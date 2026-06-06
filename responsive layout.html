@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.header,.footer{
+background:orange;
+padding:20px;
+text-align:center;
+}
+
+.container{
+display:flex;
+}
+
+.sidebar{
+width:25%;
+background:#ddd;
+padding:20px;
+}
+
+.main{
+width:75%;
+padding:20px;
+}
+
+@media(max-width:768px){
+.container{
+flex-direction:column;
+}
+
+.sidebar,.main{
+width:100%;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="header">Header</div>
+
+<div class="container">
+<div class="sidebar">Sidebar</div>
+<div class="main">Main Content</div>
+</div>
+
+<div class="footer">Footer</div>
+
+</body>
+</html>
